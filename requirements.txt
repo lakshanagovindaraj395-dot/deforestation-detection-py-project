@@ -1,0 +1,11 @@
+numpy
+matplotlib
+scikit-image
+scikit-learn
+scipy
+streamlit
+pillow
+rasterio
+torch
+torchvision
+tqdm
